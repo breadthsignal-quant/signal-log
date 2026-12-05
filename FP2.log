@@ -1,0 +1,6 @@
+# FP2: one line per issued session: <session> <commitment> <prev> <line>
+# line = SHA-256 of "FP2 <session> <commitment> <prev>"; prev = the line hash of the line before (64 zeros for the first line). A session issued twice has two lines.
+# commitment = SHA-256(nonce || record). The record and the nonce are private; the owner can show them.
+# Proofs: proofs/<chain>/<session>.line (this line as a file) with .ots (OpenTimestamps) and .tsr (freetsa.org).
+# Fingerprinting starts on 2026-12-04; earlier sessions cannot be fingerprinted after the fact.
+2026-12-04 6bed5c4d119a75a6364cab348217629879e4de8db2f547a71fd3968d115cef3b 0000000000000000000000000000000000000000000000000000000000000000 cbce25791dcccd8a294d0d07799b4e272710e01464c2de8bca7e2f9ecdcfcd03
